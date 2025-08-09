@@ -1,0 +1,74 @@
+.video_cont {
+  /* border: 2px solid rgb(0, 255, 234); */
+  margin-top: 2rem;
+  margin-left: 0.5rem;
+  width: 20rem;
+  height: 16rem;
+  border-radius: 1rem;
+  /* overflow: clip; */
+  cursor: pointer;
+
+  .image_cont {
+    /* border: 2px solid brown; */
+    height: 60%;
+    position: relative;
+    z-index: 5;
+
+    & img {
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+      border-radius: 1rem;
+    }
+
+    & p {
+      position: absolute;
+      bottom: 0;
+      color: white;
+      background-color: #090909;
+      right: 0;
+      margin-right: 0.5rem;
+      margin-bottom: 0.2rem;
+      padding: 0.1rem 0.3rem;
+      border-radius: 0.2rem;
+    }
+  }
+}
+
+.Second_part {
+  display: flex;
+  gap: 10px;
+  align-items: start;
+  margin-top: 0.5rem;
+
+  .Profile_image_holder {
+    width: 2.5rem;
+    height: 2rem;
+
+    & img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+  }
+
+  .text {
+    display: flex;
+    flex-direction: column;
+    /* border: 2px solid brown; */
+    gap: 5px;
+
+    .desc {
+      font-weight: bolder;
+      /* border: 2px solid green; */
+    }
+
+    .v_d {
+      display: flex;
+      /* border: 2px solid red; */
+      gap: 10px;
+      color: gray;
+    }
+  }
+}
